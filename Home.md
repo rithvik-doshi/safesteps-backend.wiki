@@ -1,0 +1,1 @@
+Welcome to the safesteps-software wiki! This wiki contains information about our mobile app and the app backend that we will be using.
